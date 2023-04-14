@@ -51,5 +51,5 @@ This item tag can be modified to add or remove items that have the explosion beh
 # What are these advancements?
 Well... The first is gained upon obtaining a block of lava, another gained upon obtaining lava soup and the last one obtained by eating a lava block.
 
-# ...Why?
+# ... Why?
 ... N-Next question!
